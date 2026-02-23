@@ -60,9 +60,9 @@ export default function About() {
           </motion.div>
         </div>
 
-        <div className="grid md:grid-cols-2 gap-8">
+        <div className="grid md gap-8">
           {/* Education Card */}
-          <motion.div {...fadeUp(0.1)} className="card p-8">
+          <motion.div {...fadeUp(0.1)} className="card p-8 ">
             <div className="accent-line" />
             <h2 className="text-2xl font-bold mb-6" style={{ color: 'var(--ink)' }}>Education</h2>
             {[
